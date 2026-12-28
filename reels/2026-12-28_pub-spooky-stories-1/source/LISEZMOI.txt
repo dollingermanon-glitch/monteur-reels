@@ -1,0 +1,1 @@
+Rendu : copier as/ + tools/fonts (Inter.ttf, PlayfairDisplay.ttf, PlayfairDisplay-Italic.ttf dans as/), puis base.py > caps.py > mix.py > node shot.js fin all > enc.sh
